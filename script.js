@@ -3,7 +3,7 @@ const CONFIG = {
   githubUser: "LeandroCell",
   wordmark: "LEO",
   name: "Leandro Paolicelli",
-  role: "Informatik-Student · angehender Fachinformatiker Digitale Vernetzung (Mercedes-Benz, ab Sep 2027)",
+  role: "Informatik-Student",
   location: "Deutschland",
   email: "leandropaolicelli@gmail.com",
   portfolio: "https://leandropaolicelli.de",
